@@ -1,0 +1,31 @@
+Practical 3. 
+
+                                                                                                                   
+1. create a file 
+	 nano sum.c                              
+                                                                                                                    
+2.  compile that file 
+	mpicc sum.c                             
+                                                                                                                    
+3. Run that file 
+	mpirun --allow-run-as-root -np 4 ./a.out
+
+
+4. enter the elemets 
+
+( remember there is glitch in the input statement . directly type the number of elements to add )
+
+	4
+	Enter number of elements: Enter 4 elements:
+	1
+	2
+	3
+	4
+	Local sum at rank 2 = 3
+	Local sum at rank 3 = 4
+	Local sum at rank 0 = 1
+	Final Sum = 10
+	Local sum at rank 1 = 2
+                                                                                                                    
+
+

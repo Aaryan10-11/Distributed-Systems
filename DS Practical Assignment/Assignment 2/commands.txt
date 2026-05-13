@@ -1,0 +1,23 @@
+
+you have to run the code in Ubuntu.
+Note :Assign2 Run on Java 8 version or Install Java 8 version
+
+You have to create 4 file.
+1)ReverseClient.java
+2)ReverseImpl.java
+3)ReverseModule.idl
+4)ReverseServer.java
+
+Server:
+
+idlj -fall ReverseModule.idl
+javac *.java ReverseModule/*.java
+orbd -ORBInitialPort 1050&
+java ReverseServer -ORBInitialPort 1050& -ORBInitialHost localhost&
+
+Client:
+
+java ReverseClient -ORBInitialPort 1050 -ORBInitialHost localhost&
+
+// enter string
+//result will be Reverse String

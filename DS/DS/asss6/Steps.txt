@@ -1,0 +1,34 @@
+Practical 6. 
+
+[ A ]
+
+Bully
+
+create a file named Bully.java
+	nano Bully.java
+
+paste the code
+
+compile the code 
+	javac Bully.java
+
+run the code 
+	java Bully
+
+
+
+[ B ]
+
+Ring
+
+create a file named Ring
+	nano Ring.java
+
+paste teh code 
+
+compile the code 
+	javac Ring.java
+
+run the code 
+	java Ring 
+

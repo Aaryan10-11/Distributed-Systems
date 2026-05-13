@@ -1,0 +1,18 @@
+practical 1.
+
+
+1.  create all 4 .java files
+	nano Client.java Server.java ServerImpl.java ServerIntf.java
+
+2. paste the code 
+
+3. compile all the files 
+	javac Client.java Server.java ServerImpl.java ServerIntf.java 
+
+4. open 3 terminals and type 
+	1. 	rmiregistory 
+	2. 	java Sever
+	3. 	java Client
+
+5. Enter numbers 
+	

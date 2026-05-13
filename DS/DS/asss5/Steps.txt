@@ -1,0 +1,16 @@
+Practical 5
+
+
+create a file named TRing.java
+	nano TRing.java
+
+paste the code
+
+
+compile it 
+	javac TRing.java
+
+run it 
+	java TRing
+
+( enter numbers but remember it the total number of process is 8 then the sender and receiver should be less that 8 and sender should be less that that of receiver. )
